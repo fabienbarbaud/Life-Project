@@ -1,0 +1,21 @@
+node_modules/
+*.log
+.omo-evidence/
+# Artefacts runtime agent : pages HTML de previsualisation (.senpi/html-pages/)
+.senpi/
+bun.lockb
+# Secrets de l'APPLICATION - jamais commites (l'environnement omo ne les lit pas)
+.env
+.env.local
+
+# ---------------------------------------------------------------------------
+# Environnement agent local (omo-kit) : jamais publie sur GitHub.
+# Les dossiers restent dans le worktree pour l'usage local, mais rien de tout
+# cela n'entre dans l'historique du depot public.
+# ---------------------------------------------------------------------------
+.agents/
+.devcontainer/
+.omo/
+.opencode/
+.vscode/
+skills-lock.json

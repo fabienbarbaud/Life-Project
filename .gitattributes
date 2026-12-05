@@ -1,0 +1,14 @@
+* text=auto
+*.sh text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+*.tar.gz binary
+# eol par paire : CRLF casse les shebangs au clone Windows (*.sh -> lf) ;
+# les labels/goto de cmd.exe cassent en LF (*.ps1/*.cmd/*.bat -> crlf).
+*.bat text eol=crlf
+.devcontainer/VERSIONS eol=lf

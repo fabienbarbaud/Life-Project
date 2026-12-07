@@ -1,0 +1,13 @@
+{
+  "name": "life-project-kernel",
+  "version": "0.1.0",
+  "description": "KERNEL du Secteur : moteur de règles déterministe du LIFE PROJECT — Physique immuable, Grammaire de l'Invention, processus législatif, cycle JOUR/NUIT/AUBE.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5"
+  }
+}
